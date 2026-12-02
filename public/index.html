@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RapidExpress | Sistema de gestión</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span>🚚</span>
+            <div>
+                <h1>RapidExpress</h1>
+                <p>Sistema de gestión de envíos</p>
+            </div>
+        </div>
+        <span class="status">API conectada</span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Panel de administración</h2>
+            <p>Bienvenido al sistema de gestión de RapidExpress.</p>
+        </section>
+
+        <section class="statistics">
+            <article class="stat-card">
+                <span>👥</span>
+                <h3>Clientes</h3>
+                <p id="totalClientes">0</p>
+            </article>
+
+            <article class="stat-card">
+                <span>📦</span>
+                <h3>Envíos</h3>
+                <p id="totalEnvios">0</p>
+            </article>
+
+            <article class="stat-card">
+                <span>💳</span>
+                <h3>Pagos</h3>
+                <p id="totalPagos">0</p>
+            </article>
+
+            <article class="stat-card">
+                <span>🚴</span>
+                <h3>Repartidores</h3>
+                <p id="totalRepartidores">0</p>
+            </article>
+        </section>
+
+        <section class="content-card">
+            <h2>Gestión del sistema</h2>
+            <p>Selecciona el módulo que deseas administrar.</p>
+
+            <div class="modules">
+                <button onclick="mostrarModulo('clientes')">👥 Clientes</button>
+                <button onclick="mostrarModulo('envios')">📦 Envíos</button>
+                <button onclick="mostrarModulo('pagos')">💳 Pagos</button>
+                <button onclick="mostrarModulo('busquedas')">🔎 Búsquedas</button>
+            </div>
+        </section>
+
+        <section id="contenido" class="content-card">
+            <h2>Bienvenido a RapidExpress</h2>
+            <p>Selecciona un módulo para comenzar a trabajar.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>RapidExpress © 2026 | Sistema de gestión de envíos</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
